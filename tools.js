@@ -2,10 +2,10 @@
 var form= document.getElementById('myForm').addEventListener('submit', function(e){
 	e.preventDefault();
 	var targetElement= e.target.inputElement.value;
-	console.log(targetElement);
+	//console.log(targetElement);
 	//Checks if the input is empty
 	if(targetElement==''){
-		console.log('Give an Input first!');
+		alert('Give an Input first!');
 		return;
 	}
 	
@@ -13,7 +13,7 @@ var form= document.getElementById('myForm').addEventListener('submit', function(
 	var elementValue= findElementValById(targetElement);	
 	if(elementValue){
 		//If found then show the result
-		console.log(elementValue);
+		alert(elementValue);
 	}else if(elementValue=='Not Found'){
 		//If not found with id then look for class names
 		findElementValByClassname(targetElement);
@@ -36,13 +36,13 @@ function findElementValByClassname(targetElement){
 	if(elements.length>0){
 		for(var i=0; i<elements.length; i++){
 			if(elements.length >0 && elements[i].id!=null){
-				console.log('Id: '+elements[i].id+" Value: "+elements[i].value);
+				alert('Id: '+elements[i].id+" Value: "+elements[i].value);
 			}else if(elements.length>0 && elements[i].id == null){
-				console.log('Name: '+elements[i].name +" Value: "+elements[i].value);
+				alert('Name: '+elements[i].name +" Value: "+elements[i].value);
 			}	
 		}		
 	}else{
-		console.log('Opps! Couldnt find the element!');
+		alert('Opps! Couldnt find the element!');
 	}
 }
 
