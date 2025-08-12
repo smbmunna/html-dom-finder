@@ -1,0 +1,53 @@
+<html>
+	<head>
+		<title>Component Finder</title>
+	</head>
+	
+	<body>
+			<label for="input1">(ID input1)</label><br/>
+			<input id="input1" type="text" name="input1" placeholder="Type Text" value="My Given input" />	
+			
+			<br/>
+			<hr/>
+			<br/>
+			<label for="radio1">(ID: radio1, Class: vehicle )</label><br/>
+			<input id="radio1" class='vehicle' type="radio" text="Bike" value="Bike" />
+			<label for="Bike">Bike</label>
+			<input id="radio2" class='vehicle' type="radio" value="Car" />
+			<label for="Car">Car</label>
+			<br/>
+			<hr/>
+			<br/>
+			<label for='transmission'>Id: transmission1, transmission2 Class: transmission</label><br/>
+			<label for='transmission1'>Auto</label>			
+			<input id='transmission1' type="checkbox" class="transmission" value='auto'/>
+			<label for='transmission2'>Manual</label>
+			<input id='transmission2' type="checkbox" class='transmission' value='manual'/>
+			<br/>
+			<hr/>
+			<br/>
+			<label for='cars'>Id: cars</label><br/>			
+			<select name="cars" id="cars">
+				<option value="">Select a Car</option>
+				<option value="toyota">Toyota</option>
+				<option value="honda">Honda</option>
+				<option value="nissan">Nissan</option>
+			</select>					
+			<br/>
+			<hr/>
+			<br/>
+			
+			<!-- user section for Getters-->
+		<form id="myForm">
+			<input name="inputElement" placeholder='Give Element ID or Class'  />
+			<button >Get the Value</button>
+		</form>
+		<!-- user section for Setters-->
+		<!-- <form id="setValForm"> -->
+			<!-- <input name="" placeholder='Give Element ID or Class'  /> -->
+			<!-- <button >Get the Value</button> -->
+		<!-- </form> -->
+		
+		<script src="tools.js"></script>
+	</body>
+</html>
