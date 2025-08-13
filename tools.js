@@ -5,7 +5,8 @@ var form= document.getElementById('myForm').addEventListener('submit', function(
 	//console.log(targetElement);
 	//Checks if the input is empty
 	if(targetElement==''){
-		alert('Give an Input first!');
+		//alert('Give an Input first!');
+		console.log('Give an Input first!');
 		return;
 	}
 	
@@ -13,7 +14,8 @@ var form= document.getElementById('myForm').addEventListener('submit', function(
 	var elementValue= findElementValById(targetElement);	
 	if(elementValue){
 		//If found then show the result
-		alert(elementValue);
+		//alert(elementValue);
+		console.log(elementValue);
 	}else if(elementValue=='Not Found'){
 		//If not found with id then look for class names
 		findElementValByClassname(targetElement);
@@ -23,6 +25,19 @@ var form= document.getElementById('myForm').addEventListener('submit', function(
 //Search element with Id
 function findElementValById(targetElement){
 	var foundElement= document.getElementById(targetElement); 
+	// console.log(foundElement.__proto__);
+	// console.log(foundElement.value);
+	if(!foundElement){
+		console.log('No element found with this ID');
+		return;
+	}
+	if(foundElement.type=='select-one' && foundElement.selectedIndex<1){
+		console.log('Please select 1 option from the dropdown');
+		return; 
+	}
+	if(!foundElement.value){
+		console.log('This element does not contain any value');
+	}
 	if(foundElement!= null){
 		return foundElement.value; 
 	}else{
@@ -36,13 +51,13 @@ function findElementValByClassname(targetElement){
 	if(elements.length>0){
 		for(var i=0; i<elements.length; i++){
 			if(elements.length >0 && elements[i].id!=null){
-				alert('Id: '+elements[i].id+" Value: "+elements[i].value);
+				//alert('Id: '+elements[i].id+" Value: "+elements[i].value);
 			}else if(elements.length>0 && elements[i].id == null){
-				alert('Name: '+elements[i].name +" Value: "+elements[i].value);
+				//alert('Name: '+elements[i].name +" Value: "+elements[i].value);
 			}	
 		}		
 	}else{
-		alert('Opps! Couldnt find the element!');
+		//alert('Opps! Couldnt find the element!');
 	}
 }
 
